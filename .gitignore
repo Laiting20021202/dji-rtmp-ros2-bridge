@@ -1,0 +1,23 @@
+# ROS 2 / colcon
+build/
+install/
+log/
+.colcon*/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+venv/
+
+# Editors/OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*.swo
+*~
