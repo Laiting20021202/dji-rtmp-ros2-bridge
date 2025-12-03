@@ -1,0 +1,9 @@
+source;share/rtmp_image_bridge/hook/pythonpath.ps1
+source;share/rtmp_image_bridge/hook/pythonpath.dsv
+source;share/rtmp_image_bridge/hook/pythonpath.sh
+source;share/rtmp_image_bridge/hook/ament_prefix_path.ps1
+source;share/rtmp_image_bridge/hook/ament_prefix_path.dsv
+source;share/rtmp_image_bridge/hook/ament_prefix_path.sh
+source;../../build/rtmp_image_bridge/share/rtmp_image_bridge/hook/pythonpath_develop.ps1
+source;../../build/rtmp_image_bridge/share/rtmp_image_bridge/hook/pythonpath_develop.dsv
+source;../../build/rtmp_image_bridge/share/rtmp_image_bridge/hook/pythonpath_develop.sh

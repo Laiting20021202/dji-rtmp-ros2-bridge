@@ -1,0 +1,22 @@
+[0.617s] Invoking command in '/home/laiting/Desktop/NTHU_HRC_lab/uav/build/rtmp_image_bridge': PYTHONPATH=/home/laiting/Desktop/NTHU_HRC_lab/uav/build/rtmp_image_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/laiting/Desktop/NTHU_HRC_lab/uav/build/rtmp_image_bridge/build --no-deps symlink_data --force
+[0.891s] running develop
+[1.075s] running egg_info
+[1.076s] writing rtmp_image_bridge.egg-info/PKG-INFO
+[1.076s] writing dependency_links to rtmp_image_bridge.egg-info/dependency_links.txt
+[1.076s] writing entry points to rtmp_image_bridge.egg-info/entry_points.txt
+[1.076s] writing requirements to rtmp_image_bridge.egg-info/requires.txt
+[1.076s] writing top-level names to rtmp_image_bridge.egg-info/top_level.txt
+[1.077s] reading manifest file 'rtmp_image_bridge.egg-info/SOURCES.txt'
+[1.083s] writing manifest file 'rtmp_image_bridge.egg-info/SOURCES.txt'
+[1.085s] running build_ext
+[1.085s] Creating /home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/lib/python3.10/site-packages/rtmp-image-bridge.egg-link (link to .)
+[1.086s] Installing rtmp_receiver script to /home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/lib/rtmp_image_bridge
+[1.086s] 
+[1.086s] Installed /home/laiting/Desktop/NTHU_HRC_lab/uav/build/rtmp_image_bridge
+[1.086s] running symlink_data
+[1.087s] symbolically linking /home/laiting/Desktop/NTHU_HRC_lab/uav/build/rtmp_image_bridge/resource/rtmp_image_bridge -> /home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/share/ament_index/resource_index/packages
+[1.087s] symbolically linking /home/laiting/Desktop/NTHU_HRC_lab/uav/build/rtmp_image_bridge/package.xml -> /home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/share/rtmp_image_bridge
+[1.087s] symbolically linking /home/laiting/Desktop/NTHU_HRC_lab/uav/build/rtmp_image_bridge/launch/rtmp_receiver.launch.py -> /home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/share/rtmp_image_bridge/launch
+[1.087s] symbolically linking /home/laiting/Desktop/NTHU_HRC_lab/uav/build/rtmp_image_bridge/config/mediamtx.yml -> /home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/share/rtmp_image_bridge/config
+[1.087s] symbolically linking /home/laiting/Desktop/NTHU_HRC_lab/uav/build/rtmp_image_bridge/README.md -> /home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/share/rtmp_image_bridge
+[1.111s] Invoked command in '/home/laiting/Desktop/NTHU_HRC_lab/uav/build/rtmp_image_bridge' returned '0': PYTHONPATH=/home/laiting/Desktop/NTHU_HRC_lab/uav/build/rtmp_image_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/laiting/Desktop/NTHU_HRC_lab/uav/build/rtmp_image_bridge/build --no-deps symlink_data --force

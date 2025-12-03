@@ -1,0 +1,12 @@
+Metadata-Version: 2.1
+Name: rtmp-image-bridge
+Version: 0.1.0
+Summary: Receive RTMP stream and publish as ROS2 image
+Home-page: UNKNOWN
+Maintainer: Your Name
+Maintainer-email: user@example.com
+License: Apache-2.0
+Platform: UNKNOWN
+
+UNKNOWN
+

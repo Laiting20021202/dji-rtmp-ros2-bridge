@@ -1,0 +1,10 @@
+# Minimal configuration for an RTMP ingest that accepts any stream key.
+rtmp: yes
+hls: no
+paths:
+  all:
+    # Accept any path/key, e.g. rtmp://HOST:1935/live/<stream_key>
+    readUser: ""
+    readPass: ""
+    publishUser: ""
+    publishPass: ""

@@ -1,0 +1,40 @@
+running egg_info
+creating ../build/rtmp_image_bridge/rtmp_image_bridge.egg-info
+writing ../build/rtmp_image_bridge/rtmp_image_bridge.egg-info/PKG-INFO
+writing dependency_links to ../build/rtmp_image_bridge/rtmp_image_bridge.egg-info/dependency_links.txt
+writing entry points to ../build/rtmp_image_bridge/rtmp_image_bridge.egg-info/entry_points.txt
+writing requirements to ../build/rtmp_image_bridge/rtmp_image_bridge.egg-info/requires.txt
+writing top-level names to ../build/rtmp_image_bridge/rtmp_image_bridge.egg-info/top_level.txt
+writing manifest file '../build/rtmp_image_bridge/rtmp_image_bridge.egg-info/SOURCES.txt'
+reading manifest file '../build/rtmp_image_bridge/rtmp_image_bridge.egg-info/SOURCES.txt'
+writing manifest file '../build/rtmp_image_bridge/rtmp_image_bridge.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/laiting/Desktop/NTHU_HRC_lab/uav/build/rtmp_image_bridge/build
+creating /home/laiting/Desktop/NTHU_HRC_lab/uav/build/rtmp_image_bridge/build/lib
+creating /home/laiting/Desktop/NTHU_HRC_lab/uav/build/rtmp_image_bridge/build/lib/rtmp_image_bridge
+copying rtmp_image_bridge/rtmp_receiver.py -> /home/laiting/Desktop/NTHU_HRC_lab/uav/build/rtmp_image_bridge/build/lib/rtmp_image_bridge
+copying rtmp_image_bridge/__init__.py -> /home/laiting/Desktop/NTHU_HRC_lab/uav/build/rtmp_image_bridge/build/lib/rtmp_image_bridge
+running install
+running install_lib
+creating /home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/lib/python3.10/site-packages/rtmp_image_bridge
+copying /home/laiting/Desktop/NTHU_HRC_lab/uav/build/rtmp_image_bridge/build/lib/rtmp_image_bridge/rtmp_receiver.py -> /home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/lib/python3.10/site-packages/rtmp_image_bridge
+copying /home/laiting/Desktop/NTHU_HRC_lab/uav/build/rtmp_image_bridge/build/lib/rtmp_image_bridge/__init__.py -> /home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/lib/python3.10/site-packages/rtmp_image_bridge
+byte-compiling /home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/lib/python3.10/site-packages/rtmp_image_bridge/rtmp_receiver.py to rtmp_receiver.cpython-310.pyc
+byte-compiling /home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/lib/python3.10/site-packages/rtmp_image_bridge/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/share/ament_index
+creating /home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/share/ament_index/resource_index
+creating /home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/share/ament_index/resource_index/packages
+copying resource/rtmp_image_bridge -> /home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/share/ament_index/resource_index/packages
+copying package.xml -> /home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/share/rtmp_image_bridge
+creating /home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/share/rtmp_image_bridge/launch
+copying launch/rtmp_receiver.launch.py -> /home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/share/rtmp_image_bridge/launch
+creating /home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/share/rtmp_image_bridge/config
+copying config/mediamtx.yml -> /home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/share/rtmp_image_bridge/config
+copying README.md -> /home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/share/rtmp_image_bridge
+running install_egg_info
+Copying ../build/rtmp_image_bridge/rtmp_image_bridge.egg-info to /home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/lib/python3.10/site-packages/rtmp_image_bridge-0.1.0-py3.10.egg-info
+running install_scripts
+Installing rtmp_receiver script to /home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/lib/rtmp_image_bridge
+writing list of installed files to '/home/laiting/Desktop/NTHU_HRC_lab/uav/build/rtmp_image_bridge/install.log'

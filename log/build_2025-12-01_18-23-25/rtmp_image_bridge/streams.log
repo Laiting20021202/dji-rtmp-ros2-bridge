@@ -1,0 +1,22 @@
+[0.611s] Invoking command in '/home/laiting/Desktop/NTHU_HRC_lab/uav/rtmp_image_bridge': PYTHONPATH=/home/laiting/Desktop/NTHU_HRC_lab/uav/build/rtmp_image_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/rtmp_image_bridge build --build-base /home/laiting/Desktop/NTHU_HRC_lab/uav/build/rtmp_image_bridge/build install --record /home/laiting/Desktop/NTHU_HRC_lab/uav/build/rtmp_image_bridge/install.log --single-version-externally-managed install_data
+[0.858s] running egg_info
+[0.858s] writing ../build/rtmp_image_bridge/rtmp_image_bridge.egg-info/PKG-INFO
+[0.858s] writing dependency_links to ../build/rtmp_image_bridge/rtmp_image_bridge.egg-info/dependency_links.txt
+[0.858s] writing entry points to ../build/rtmp_image_bridge/rtmp_image_bridge.egg-info/entry_points.txt
+[0.859s] writing requirements to ../build/rtmp_image_bridge/rtmp_image_bridge.egg-info/requires.txt
+[0.859s] writing top-level names to ../build/rtmp_image_bridge/rtmp_image_bridge.egg-info/top_level.txt
+[0.860s] reading manifest file '../build/rtmp_image_bridge/rtmp_image_bridge.egg-info/SOURCES.txt'
+[0.866s] writing manifest file '../build/rtmp_image_bridge/rtmp_image_bridge.egg-info/SOURCES.txt'
+[0.867s] running build
+[0.867s] running build_py
+[0.867s] running install
+[0.867s] running install_lib
+[0.868s] running install_data
+[0.868s] copying README.md -> /home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/share/rtmp_image_bridge
+[0.868s] running install_egg_info
+[0.870s] removing '/home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/lib/python3.10/site-packages/rtmp_image_bridge-0.1.0-py3.10.egg-info' (and everything under it)
+[0.870s] Copying ../build/rtmp_image_bridge/rtmp_image_bridge.egg-info to /home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/lib/python3.10/site-packages/rtmp_image_bridge-0.1.0-py3.10.egg-info
+[0.871s] running install_scripts
+[0.887s] Installing rtmp_receiver script to /home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/lib/rtmp_image_bridge
+[0.887s] writing list of installed files to '/home/laiting/Desktop/NTHU_HRC_lab/uav/build/rtmp_image_bridge/install.log'
+[0.906s] Invoked command in '/home/laiting/Desktop/NTHU_HRC_lab/uav/rtmp_image_bridge' returned '0': PYTHONPATH=/home/laiting/Desktop/NTHU_HRC_lab/uav/build/rtmp_image_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/laiting/Desktop/NTHU_HRC_lab/uav/install/rtmp_image_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/rtmp_image_bridge build --build-base /home/laiting/Desktop/NTHU_HRC_lab/uav/build/rtmp_image_bridge/build install --record /home/laiting/Desktop/NTHU_HRC_lab/uav/build/rtmp_image_bridge/install.log --single-version-externally-managed install_data

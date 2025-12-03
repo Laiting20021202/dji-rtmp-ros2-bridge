@@ -1,0 +1,3 @@
+[console_scripts]
+rtmp_receiver = rtmp_image_bridge.rtmp_receiver:main
+
